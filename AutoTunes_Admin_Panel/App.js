@@ -1,0 +1,1 @@
+// Placeholder content for admin/src/App.js
